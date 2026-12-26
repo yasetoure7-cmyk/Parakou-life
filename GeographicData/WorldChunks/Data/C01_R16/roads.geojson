@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"path","source":"Bing","surface":"unpaved","tracktype":"grade2","osm_id":204041923},"geometry":{"type":"LineString","coordinates":[[443000,1038810.3561595277],[442964.50683842914,1038843.303612231],[442911.02785387094,1038900.3813643006]]}}
+]}

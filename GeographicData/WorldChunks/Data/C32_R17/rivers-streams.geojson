@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"intermittent":"yes","seasonal":"yes","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[473091.7177072457,1039991.5567635386],[473086.446102985,1040000]]}}
+]}

@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"source":"bing","source:date":"2/20/2012","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[442194.06428949727,1034837.1178201425],[442158.24995936657,1035000]]}},
+{"type":"Feature","properties":{"source":"bing","source:date":"2/20/2012","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[442708.98870352167,1034899.5500496854],[442656.65375649044,1035000]]}}
+]}

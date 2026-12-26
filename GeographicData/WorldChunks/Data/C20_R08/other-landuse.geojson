@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"landuse":"residential"},"geometry":{"type":"Polygon","coordinates":[[[461000,1030000],[462000,1030000],[462000,1031000],[461000,1031000],[461000,1030000]]]}},
+{"type":"Feature","properties":{"barrier":"fence","landuse":"commercial"},"geometry":{"type":"Polygon","coordinates":[[[461539.92675900506,1030675.3377581433],[461551.06998652307,1030672.1536158898],[461554.5190294605,1030684.0576493505],[461543.375805151,1030687.2417907494],[461539.92675900506,1030675.3377581433]]]}}
+]}

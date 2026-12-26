@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"place":"hamlet","source":"Bing"},"geometry":{"type":"Point","coordinates":[454166.8557640989,1024681.0960488856]}},{"type":"Feature","properties":{"name":"Sawararou","place":"village"},"geometry":{"type":"Point","coordinates":[454736.98286738916,1024490.784807637]}}]}

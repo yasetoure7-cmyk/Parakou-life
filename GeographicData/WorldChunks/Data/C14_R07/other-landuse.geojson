@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"landuse":"residential"},"geometry":{"type":"Polygon","coordinates":[[[455000,1029411.6335680548],[455000,1029000],[456000,1029000],[456000,1030000],[455000,1030000],[455000,1029823.1422854066],[455143.2536641725,1029779.4939997843],[455000,1029411.6335680548]]]}},
+{"type":"Feature","properties":{"barrier":"wall","landuse":"commercial","name":"Port sec"},"geometry":{"type":"Polygon","coordinates":[[[455000,1029804.332686682],[455000,1029507.0131610314],[455100.1204167092,1029773.4407800582],[455000,1029804.332686682]]]}}
+]}

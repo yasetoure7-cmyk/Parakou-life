@@ -1,0 +1,23 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"school","name":"CSP Nelson Mandela"},"geometry":{"type":"Point","coordinates":[456152.33566632506,1034986.4090431405]}},
+{"type":"Feature","properties":{"shop":"boutique"},"geometry":{"type":"Point","coordinates":[456694.561885469,1034376.910726725]}},
+{"type":"Feature","properties":{"shop":"boutique"},"geometry":{"type":"Point","coordinates":[456679.67232511344,1034357.4905887167]}},
+{"type":"Feature","properties":{"shop":"boutique"},"geometry":{"type":"Point","coordinates":[456693.9567494531,1034375.8389523013]}},
+{"type":"Feature","properties":{"name":"Invest Drink sarl","shop":"boutique"},"geometry":{"type":"Point","coordinates":[456096.2297511152,1034941.9493287422]}},
+{"type":"Feature","properties":{"name":"Atelier de coiffure","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[456143.250063531,1034972.5548549213]}},
+{"type":"Feature","properties":{"shop":"charity"},"geometry":{"type":"Point","coordinates":[456041.1717846332,1034950.1271349954]}},
+{"type":"Feature","properties":{"shop":"boutique"},"geometry":{"type":"Point","coordinates":[456647.89856198867,1034312.3173587369]}},
+{"type":"Feature","properties":{"shop":"boutique"},"geometry":{"type":"Point","coordinates":[456758.7480129297,1034459.2297642699]}},
+{"type":"Feature","properties":{"amenity":"gambling","name":"Salle de jeux"},"geometry":{"type":"Point","coordinates":[456270.270213907,1034028.1886656745]}},
+{"type":"Feature","properties":{"amenity":"pub"},"geometry":{"type":"Point","coordinates":[456001.29200157966,1034980.3338410206]}},
+{"type":"Feature","properties":{"shop":"boutique"},"geometry":{"type":"Point","coordinates":[456694.7812509871,1034376.6893571576]}},
+{"type":"Feature","properties":{"amenity":"clinic","healthcare":"clinic","name":"Impact allô docteurs"},"geometry":{"type":"Point","coordinates":[456493.3830239806,1034111.3231332591]}},
+{"type":"Feature","properties":{"name":"CSP le Ronier","office":"educational_institution"},"geometry":{"type":"Point","coordinates":[456470.3582195511,1034083.6421745062]}},
+{"type":"Feature","properties":{"shop":"clothes"},"geometry":{"type":"Point","coordinates":[456261.6145823502,1034035.4402605226]}},
+{"type":"Feature","properties":{"shop":"boutique"},"geometry":{"type":"Point","coordinates":[456701.91775095393,1034385.6700637575]}},
+{"type":"Feature","properties":{"shop":"boutique"},"geometry":{"type":"Point","coordinates":[456702.11475926806,1034385.0949207556]}},
+{"type":"Feature","properties":{"shop":"clothes"},"geometry":{"type":"Point","coordinates":[456485.94048221345,1034103.6916630946]}},
+{"type":"Feature","properties":{"name":"Jojo","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[456759.1205510326,1034458.5106947491]}},
+{"type":"Feature","properties":{"name":"Poissonnerie et divers","shop":"seafood"},"geometry":{"type":"Point","coordinates":[456680.9370808895,1034359.2581652667]}},
+{"type":"Feature","properties":{"name":"Jude","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[456647.62331447087,1034311.6653511168]}}
+]}

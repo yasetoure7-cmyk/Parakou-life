@@ -1,0 +1,16 @@
+{
+  "world_name": "PARAKOU LIFE",
+  "coordinate_system": "EPSG:32631",
+  "world_origin_easting": 441000,
+  "world_origin_northing": 1022000,
+  "chunk_size_meters": 1000,
+  "world_width_chunks": 33,
+  "world_height_chunks": 23,
+  "commune_area_km2": 469.06202891436766,
+  "coordinate_axis": {
+    "x": "easting",
+    "y": "northing",
+    "godot_x": "easting",
+    "godot_z": "northing"
+  }
+}

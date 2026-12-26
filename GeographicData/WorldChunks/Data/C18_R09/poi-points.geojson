@@ -1,0 +1,18 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"place_of_worship","religion":"muslim"},"geometry":{"type":"Point","coordinates":[459878.43355763296,1031291.3645836973]}},
+{"type":"Feature","properties":{"amenity":"pharmacy","healthcare":"pharmacy","name":"Pharmacie Banikani"},"geometry":{"type":"Point","coordinates":[459741.20755929785,1031607.7899867125]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","religion":"muslim"},"geometry":{"type":"Point","coordinates":[459080.0905194579,1031979.8359093197]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","religion":"muslim"},"geometry":{"type":"Point","coordinates":[459960.4598570698,1031903.2377253526]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[459907.2856255031,1031730.6729677776]}},
+{"type":"Feature","properties":{"amenity":"mobile_money_agent","name":"Mobile money"},"geometry":{"type":"Point","coordinates":[459888.60164667503,1031981.0367154728]}},
+{"type":"Feature","properties":{"name":"MHD Design pressing","phone":"96790442","shop":"dry_cleaning"},"geometry":{"type":"Point","coordinates":[459395.44174339017,1031025.6899995353]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[459479.98565857596,1031506.4226867073]}},
+{"type":"Feature","properties":{"amenity":"mobile_money_agent"},"geometry":{"type":"Point","coordinates":[459849.6370093832,1031755.3767487577]}},
+{"type":"Feature","properties":{"amenity":"school","name":"école AL-BIRR"},"geometry":{"type":"Point","coordinates":[459110.9295003679,1031180.7305779749]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[459233.19744324463,1031054.7608203866]}},
+{"type":"Feature","properties":{"name":"إن شاء الله","shop":"boutique"},"geometry":{"type":"Point","coordinates":[459979.81017261476,1031095.2012709186]}},
+{"type":"Feature","properties":{"name":"Miséricorde decor Banikani","shop":"paint"},"geometry":{"type":"Point","coordinates":[459964.1411632514,1031128.7617757021]}},
+{"type":"Feature","properties":{"amenity":"gambling","name":"JSK Banikani"},"geometry":{"type":"Point","coordinates":[459978.34719494754,1031103.4948887246]}},
+{"type":"Feature","properties":{"shop":"gift"},"geometry":{"type":"Point","coordinates":[459985.07954501384,1031114.7873295888]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[459942.87718901323,1031912.3550915077]}}
+]}

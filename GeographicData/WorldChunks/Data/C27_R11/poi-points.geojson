@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"toilets"},"geometry":{"type":"Point","coordinates":[468729.2974193347,1033224.591810857]}},
+{"type":"Feature","properties":{"amenity":"toilets"},"geometry":{"type":"Point","coordinates":[468784.42631556187,1033285.2672842133]}}
+]}

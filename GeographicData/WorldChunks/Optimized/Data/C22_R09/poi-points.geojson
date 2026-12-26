@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"amenity":"social_facility","name":"Farine de maïs"},"geometry":{"type":"Point","coordinates":[463633.25426143454,1031397.4075937334]}},{"type":"Feature","properties":{"name":"Coiffure","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[463898.13178945135,1031226.2439468027]}}]}

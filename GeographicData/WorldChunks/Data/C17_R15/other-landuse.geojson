@@ -1,0 +1,5 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"landuse":"residential"},"geometry":{"type":"Polygon","coordinates":[[[458000,1037000],[459000,1037000],[459000,1038000],[458000,1038000],[458000,1037000]]]}},
+{"type":"Feature","properties":{"barrier":"wall","landuse":"education","source":"bing","source:date":"2012"},"geometry":{"type":"Polygon","coordinates":[[[458527.6995623815,1037818.4968947774],[458539.6681364948,1037727.2703741131],[458700.05240880564,1037730.9790153345],[458701.16706160293,1037797.8235960514],[458527.6995623815,1037818.4968947774]]]}},
+{"type":"Feature","properties":{"landuse":"recreation_ground","source":"bing","source:date":"3/13/2012"},"geometry":{"type":"Polygon","coordinates":[[[458366.2146378835,1037262.676671493],[458366.47309659515,1037227.4623982502],[458392.0563042188,1037227.6448704652],[458391.79783409747,1037262.8701987976],[458366.2146378835,1037262.676671493]]]}}
+]}

@@ -1,0 +1,14 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"school","name":"Complexe Scolaire Tranza A et B"},"geometry":{"type":"Point","coordinates":[459303.1845328608,1033807.3840645406]}},
+{"type":"Feature","properties":{"name":"Hôtel le MONO","phone":"+22966660228","tourism":"hotel"},"geometry":{"type":"Point","coordinates":[459829.89929003664,1033965.3240798934]}},
+{"type":"Feature","properties":{"name":"PADME","office":"financial"},"geometry":{"type":"Point","coordinates":[459386.2615618938,1033845.772290075]}},
+{"type":"Feature","properties":{"amenity":"bar","name":"Bar Restau l’Ascenseur"},"geometry":{"type":"Point","coordinates":[459188.3058590297,1033726.3195361868]}},
+{"type":"Feature","properties":{"amenity":"restaurant","name":"Le moment"},"geometry":{"type":"Point","coordinates":[459104.6791488931,1033718.9559149161]}},
+{"type":"Feature","properties":{"name":"Direction de l’aménagement et de l’équipement rural","office":"government"},"geometry":{"type":"Point","coordinates":[459115.03047618375,1033684.3612817893]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Église assemblée de Dieu"},"geometry":{"type":"Point","coordinates":[459019.42830446013,1033712.6003035802]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","religion":"muslim"},"geometry":{"type":"Point","coordinates":[459399.46329883026,1033890.359025223]}},
+{"type":"Feature","properties":{"amenity":"restaurant","name":"La Dynastie Royale"},"geometry":{"type":"Point","coordinates":[459411.06447592285,1033927.0091139456]}},
+{"type":"Feature","properties":{"amenity":"restaurant","name":"Bar -Restau Le réconfort"},"geometry":{"type":"Point","coordinates":[459961.57550488383,1033737.6739632429]}},
+{"type":"Feature","properties":{"name":"Hôtel Penta","tourism":"hotel"},"geometry":{"type":"Point","coordinates":[459946.7342035803,1033795.336139054]}},
+{"type":"Feature","properties":{"name":"Parakoise","phone":"65315469","shop":"boutique"},"geometry":{"type":"Point","coordinates":[459974.2630264741,1033104.6846774485]}}
+]}

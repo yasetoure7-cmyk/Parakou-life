@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"path","source":"Bing","source:date":"1/15/2010","osm_id":522292717},"geometry":{"type":"LineString","coordinates":[[445276.39479603013,1028826.0386387346],[445279.36313939333,1028883.795869329],[445275.6207377004,1028940.2879203311],[445277.7493536096,1028993.5432661619],[445276.366577334,1029000]]}},
+{"type":"Feature","properties":{"highway":"unclassified","source":"Bing","source:date":"1/15/2010","osm_id":522292718},"geometry":{"type":"LineString","coordinates":[[445469.4041343064,1029000],[445546.27565690567,1028905.0807031182],[445627.4524032728,1028815.1234774137]]}}
+]}

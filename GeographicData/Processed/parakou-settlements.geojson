@@ -1,0 +1,1046 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6278258,
+          9.3400159
+        ]
+      },
+      "properties": {
+        "name": "Parakou",
+        "name:ar": "باراكو",
+        "name:ko": "파라쿠",
+        "name:ru": "Параку",
+        "name:uk": "Параку",
+        "place": "city",
+        "population": "250000",
+        "wikidata": "Q688324",
+        "wikipedia": "fr:Parakou"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5069585,
+          9.3241848
+        ]
+      },
+      "properties": {
+        "name": "Barerou",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4910668,
+          9.3153763
+        ]
+      },
+      "properties": {
+        "name": "Sebou",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5439726,
+          9.3453059
+        ]
+      },
+      "properties": {
+        "name": "Tourou",
+        "name:ru": "Туру",
+        "place": "suburb",
+        "wikidata": "Q7829366",
+        "wikipedia:en": "Tourou"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.624312,
+          9.4480848
+        ]
+      },
+      "properties": {
+        "name": "Komiguea",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6593921,
+          9.3612078
+        ]
+      },
+      "properties": {
+        "name": "Sokouno",
+        "place": "hamlet",
+        "wikidata": "Q7555318"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6656175,
+          9.3615307
+        ]
+      },
+      "properties": {
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6684541,
+          9.3749677
+        ]
+      },
+      "properties": {
+        "name": "Koroborou",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6685857,
+          9.3881105
+        ]
+      },
+      "properties": {
+        "name": "Komiworou Gah",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6765632,
+          9.3934625
+        ]
+      },
+      "properties": {
+        "name": "Alafiarou",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6676272,
+          9.4018526
+        ]
+      },
+      "properties": {
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6833698,
+          9.4061879
+        ]
+      },
+      "properties": {
+        "name": "Douroubé",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6918754,
+          9.4107989
+        ]
+      },
+      "properties": {
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7176282,
+          9.4275908
+        ]
+      },
+      "properties": {
+        "name": "Darnon",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7431626,
+          9.4459374
+        ]
+      },
+      "properties": {
+        "name": "Gbégourou",
+        "place": "town"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.743665,
+          9.2891576
+        ]
+      },
+      "properties": {
+        "name": "Kika-Barrage (Kika II)",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7288952,
+          9.2901914
+        ]
+      },
+      "properties": {
+        "name": "Kpassa",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6936409,
+          9.3134763
+        ]
+      },
+      "properties": {
+        "name": "Kokoma Ganda",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6833111,
+          9.3233733
+        ]
+      },
+      "properties": {
+        "name": "Kokoma",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6417245,
+          9.2766432
+        ]
+      },
+      "properties": {
+        "place": "hamlet",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6419089,
+          9.2936856
+        ]
+      },
+      "properties": {
+        "place": "hamlet",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6324949,
+          9.2945607
+        ]
+      },
+      "properties": {
+        "place": "hamlet",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.582699,
+          9.2695601
+        ]
+      },
+      "properties": {
+        "place": "hamlet",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5821914,
+          9.2758158
+        ]
+      },
+      "properties": {
+        "name": "Bakpérou",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5857079,
+          9.2818089
+        ]
+      },
+      "properties": {
+        "fixme": "name",
+        "place": "hamlet",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.632972,
+          9.2772144
+        ]
+      },
+      "properties": {
+        "fixme": "name+residential area",
+        "place": "hamlet",
+        "source": "bing",
+        "source:date": "3/13/2012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5966415,
+          9.2804915
+        ]
+      },
+      "properties": {
+        "name": "Gomboko",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6165056,
+          9.3412055
+        ]
+      },
+      "properties": {
+        "name": "Kpébié",
+        "place": "suburb",
+        "wikidata": "Q107974666"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5368601,
+          9.3632288
+        ]
+      },
+      "properties": {
+        "fixme": "name",
+        "place": "hamlet",
+        "source": "bing",
+        "source:date": "2/20/2012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5786865,
+          9.4062843
+        ]
+      },
+      "properties": {
+        "fixme": "name",
+        "place": "isolated_dwelling"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4947041,
+          9.316966
+        ]
+      },
+      "properties": {
+        "name": "Gombouerou",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4666337,
+          9.3878879
+        ]
+      },
+      "properties": {
+        "name": "Monnon",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4864741,
+          9.4015714
+        ]
+      },
+      "properties": {
+        "fixme": "name",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7453536,
+          9.4481411
+        ]
+      },
+      "properties": {
+        "name": "Guéssou",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7276885,
+          9.4364887
+        ]
+      },
+      "properties": {
+        "name": "Darnon Gah",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7114934,
+          9.4323187
+        ]
+      },
+      "properties": {
+        "name": "Djodi Kpérou",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6998365,
+          9.4278735
+        ]
+      },
+      "properties": {
+        "name": "Bana Kparou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6943004,
+          9.4148127
+        ]
+      },
+      "properties": {
+        "name": "Atagara Kparou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6769197,
+          9.3863609
+        ]
+      },
+      "properties": {
+        "name": "Korobororou-Peulh",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6395297,
+          9.3387666
+        ]
+      },
+      "properties": {
+        "name": "Lémanda",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6679933,
+          9.3272482
+        ]
+      },
+      "properties": {
+        "name": "Alfa-Kpara",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6603383,
+          9.3302707
+        ]
+      },
+      "properties": {
+        "name": "Assagbinin-Baka",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6493037,
+          9.3329333
+        ]
+      },
+      "properties": {
+        "name": "Banikanni-Eni",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7124643,
+          9.2871318
+        ]
+      },
+      "properties": {
+        "name": "Okpara Kpassa",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6473725,
+          9.3240667
+        ]
+      },
+      "properties": {
+        "name": "Banikanni",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6547968,
+          9.3189161
+        ]
+      },
+      "properties": {
+        "name": "Rose-Croix-Bah-Mora",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6079977,
+          9.3505705
+        ]
+      },
+      "properties": {
+        "name": "Alaga",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6062971,
+          9.3454044
+        ]
+      },
+      "properties": {
+        "name": "Camp Adagbè",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5910836,
+          9.3241779
+        ]
+      },
+      "properties": {
+        "name": "Gaanon",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5952732,
+          9.299488
+        ]
+      },
+      "properties": {
+        "name": "Béyarou",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5859392,
+          9.2818641
+        ]
+      },
+      "properties": {
+        "name": "Kpètè-Kpètèrou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5901288,
+          9.2788358
+        ]
+      },
+      "properties": {
+        "name": "Nèkè Kparou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5878918,
+          9.2678448
+        ]
+      },
+      "properties": {
+        "name": "Sawararou",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5801349,
+          9.2718844
+        ]
+      },
+      "properties": {
+        "name": "Kikpari",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.729609,
+          9.3690431
+        ]
+      },
+      "properties": {
+        "name": "Tiko Borou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7171904,
+          9.4133811
+        ]
+      },
+      "properties": {
+        "name": "Adamou Kparou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7170294,
+          9.3468176
+        ]
+      },
+      "properties": {
+        "name": "Barrage",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7312398,
+          9.343774
+        ]
+      },
+      "properties": {
+        "name": "Azanou Kparou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7216911,
+          9.3487285
+        ]
+      },
+      "properties": {
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7062845,
+          9.3513645
+        ]
+      },
+      "properties": {
+        "name": "Pépékino",
+        "place": "hamlet",
+        "wikidata": "Q15265951"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7214095,
+          9.3350189
+        ]
+      },
+      "properties": {
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6994985,
+          9.3397088
+        ]
+      },
+      "properties": {
+        "name": "Chantier",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6923075,
+          9.3301543
+        ]
+      },
+      "properties": {
+        "name": "Sinworou Gah",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7447742,
+          9.2768822
+        ]
+      },
+      "properties": {
+        "name": "Débarou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7071804,
+          9.3085087
+        ]
+      },
+      "properties": {
+        "name": "Cité Ouvrière",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7559483,
+          9.2951152
+        ]
+      },
+      "properties": {
+        "name": "Kékéré N'Kparou",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7008235,
+          9.2772952
+        ]
+      },
+      "properties": {
+        "name": "Dikpo",
+        "place": "village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7120137,
+          9.2645993
+        ]
+      },
+      "properties": {
+        "name": "Kpassa Barrage",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6290662,
+          9.3538702
+        ]
+      },
+      "properties": {
+        "name": "Ladji Farani",
+        "place": "quarter",
+        "source": "local knowledge;aerial imagery"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6222493,
+          9.3449824
+        ]
+      },
+      "properties": {
+        "name": "Boundarou",
+        "place": "quarter",
+        "population": "1636",
+        "source": "INSAE;2013"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6223734,
+          9.3471806
+        ]
+      },
+      "properties": {
+        "name": "Gah",
+        "place": "quarter",
+        "population": "3840",
+        "source": "Bing",
+        "wikidata": "Q108117480",
+        "wikipedia": "fr:Gah centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6356051,
+          9.3278035
+        ]
+      },
+      "properties": {
+        "name": "Maison Moussa",
+        "place": "isolated_dwelling"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6648277,
+          9.4381352
+        ]
+      },
+      "properties": {
+        "place": "hamlet"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"landuse":"residential"},"geometry":{"type":"Polygon","coordinates":[[[459000,1039003.8261776695],[459000,1039000],[459001.4791463032,1039000],[459000,1039003.8261776695]]]}},
+{"type":"Feature","properties":{"landuse":"recreation_ground","source":"bing","source:date":"3/13/2012","surface":"dirt"},"geometry":{"type":"Polygon","coordinates":[[[459000,1039384.566793378],[459000,1039332.9383865414],[459003.7854047577,1039332.5544627368],[459009.03297361033,1039383.6506495054],[459000,1039384.566793378]]]}}
+]}

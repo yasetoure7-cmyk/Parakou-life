@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"fuel","name":"JNP fuel station"},"geometry":{"type":"Point","coordinates":[456887.06143067556,1030187.2736474837]}},
+{"type":"Feature","properties":{"amenity":"fuel","name":"JNP"},"geometry":{"type":"Point","coordinates":[456829.35540414014,1030101.5417844704]}}
+]}

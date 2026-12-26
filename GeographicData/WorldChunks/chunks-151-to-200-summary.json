@@ -1,0 +1,906 @@
+{
+  "batch": 4,
+  "chunks": [
+    {
+      "id": "C17_R07",
+      "datasets": {
+        "buildings": 773,
+        "roads": 63,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 1,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 839
+    },
+    {
+      "id": "C18_R07",
+      "datasets": {
+        "buildings": 560,
+        "roads": 47,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 2,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 611
+    },
+    {
+      "id": "C19_R07",
+      "datasets": {
+        "buildings": 180,
+        "roads": 24,
+        "settlements": 0,
+        "rivers-streams": 2,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 4,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 211
+    },
+    {
+      "id": "C20_R07",
+      "datasets": {
+        "buildings": 175,
+        "roads": 54,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 25,
+        "poi-areas": 4,
+        "poi-lines": 4
+      },
+      "total_features": 264
+    },
+    {
+      "id": "C21_R07",
+      "datasets": {
+        "buildings": 415,
+        "roads": 53,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 22,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 492
+    },
+    {
+      "id": "C22_R07",
+      "datasets": {
+        "buildings": 150,
+        "roads": 20,
+        "settlements": 0,
+        "rivers-streams": 2,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 5,
+        "poi-areas": 2,
+        "poi-lines": 2
+      },
+      "total_features": 182
+    },
+    {
+      "id": "C23_R07",
+      "datasets": {
+        "buildings": 47,
+        "roads": 7,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 6,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 61
+    },
+    {
+      "id": "C24_R07",
+      "datasets": {
+        "buildings": 25,
+        "roads": 4,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 1,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 30
+    },
+    {
+      "id": "C25_R07",
+      "datasets": {
+        "buildings": 260,
+        "roads": 9,
+        "settlements": 1,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 1,
+        "agriculture": 2,
+        "vegetation": 0,
+        "other-landuse": 2,
+        "poi-points": 0,
+        "poi-areas": 1,
+        "poi-lines": 1
+      },
+      "total_features": 277
+    },
+    {
+      "id": "C26_R07",
+      "datasets": {
+        "buildings": 18,
+        "roads": 9,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 2,
+        "other-landuse": 4,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 33
+    },
+    {
+      "id": "C27_R07",
+      "datasets": {
+        "buildings": 0,
+        "roads": 3,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 2,
+        "other-landuse": 5,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 11
+    },
+    {
+      "id": "C28_R07",
+      "datasets": {
+        "buildings": 0,
+        "roads": 4,
+        "settlements": 0,
+        "rivers-streams": 2,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 3,
+        "vegetation": 2,
+        "other-landuse": 1,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 12
+    },
+    {
+      "id": "C29_R07",
+      "datasets": {
+        "buildings": 0,
+        "roads": 3,
+        "settlements": 0,
+        "rivers-streams": 2,
+        "drainage": 0,
+        "water-surfaces": 1,
+        "agriculture": 0,
+        "vegetation": 1,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 7
+    },
+    {
+      "id": "C30_R07",
+      "datasets": {
+        "buildings": 0,
+        "roads": 0,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 1,
+        "agriculture": 0,
+        "vegetation": 1,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 3
+    },
+    {
+      "id": "C02_R08",
+      "datasets": {
+        "buildings": 0,
+        "roads": 1,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 2
+    },
+    {
+      "id": "C03_R08",
+      "datasets": {
+        "buildings": 18,
+        "roads": 5,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 25
+    },
+    {
+      "id": "C04_R08",
+      "datasets": {
+        "buildings": 236,
+        "roads": 6,
+        "settlements": 1,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 3,
+        "poi-points": 0,
+        "poi-areas": 1,
+        "poi-lines": 1
+      },
+      "total_features": 248
+    },
+    {
+      "id": "C05_R08",
+      "datasets": {
+        "buildings": 31,
+        "roads": 6,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 38
+    },
+    {
+      "id": "C06_R08",
+      "datasets": {
+        "buildings": 16,
+        "roads": 5,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 23
+    },
+    {
+      "id": "C07_R08",
+      "datasets": {
+        "buildings": 0,
+        "roads": 1,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 3
+    },
+    {
+      "id": "C08_R08",
+      "datasets": {
+        "buildings": 7,
+        "roads": 11,
+        "settlements": 0,
+        "rivers-streams": 2,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 2,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 22
+    },
+    {
+      "id": "C09_R08",
+      "datasets": {
+        "buildings": 0,
+        "roads": 7,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 8
+    },
+    {
+      "id": "C10_R08",
+      "datasets": {
+        "buildings": 8,
+        "roads": 8,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 17
+    },
+    {
+      "id": "C11_R08",
+      "datasets": {
+        "buildings": 6,
+        "roads": 2,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 9
+    },
+    {
+      "id": "C12_R08",
+      "datasets": {
+        "buildings": 11,
+        "roads": 1,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 2,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 15
+    },
+    {
+      "id": "C13_R08",
+      "datasets": {
+        "buildings": 154,
+        "roads": 39,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 1,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 195
+    },
+    {
+      "id": "C14_R08",
+      "datasets": {
+        "buildings": 498,
+        "roads": 66,
+        "settlements": 1,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 1,
+        "other-landuse": 1,
+        "poi-points": 0,
+        "poi-areas": 3,
+        "poi-lines": 3
+      },
+      "total_features": 574
+    },
+    {
+      "id": "C15_R08",
+      "datasets": {
+        "buildings": 469,
+        "roads": 65,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 1,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 2,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 539
+    },
+    {
+      "id": "C16_R08",
+      "datasets": {
+        "buildings": 980,
+        "roads": 80,
+        "settlements": 0,
+        "rivers-streams": 7,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 1,
+        "vegetation": 0,
+        "other-landuse": 2,
+        "poi-points": 8,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 1078
+    },
+    {
+      "id": "C17_R08",
+      "datasets": {
+        "buildings": 1876,
+        "roads": 80,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 41,
+        "poi-areas": 1,
+        "poi-lines": 1
+      },
+      "total_features": 2001
+    },
+    {
+      "id": "C18_R08",
+      "datasets": {
+        "buildings": 1131,
+        "roads": 58,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 20,
+        "poi-areas": 1,
+        "poi-lines": 1
+      },
+      "total_features": 1213
+    },
+    {
+      "id": "C19_R08",
+      "datasets": {
+        "buildings": 1627,
+        "roads": 65,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 2,
+        "poi-points": 60,
+        "poi-areas": 1,
+        "poi-lines": 1
+      },
+      "total_features": 1757
+    },
+    {
+      "id": "C20_R08",
+      "datasets": {
+        "buildings": 1590,
+        "roads": 59,
+        "settlements": 1,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 1,
+        "vegetation": 0,
+        "other-landuse": 2,
+        "poi-points": 52,
+        "poi-areas": 5,
+        "poi-lines": 5
+      },
+      "total_features": 1715
+    },
+    {
+      "id": "C21_R08",
+      "datasets": {
+        "buildings": 581,
+        "roads": 41,
+        "settlements": 1,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 1,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 14,
+        "poi-areas": 1,
+        "poi-lines": 1
+      },
+      "total_features": 642
+    },
+    {
+      "id": "C22_R08",
+      "datasets": {
+        "buildings": 206,
+        "roads": 12,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 2,
+        "poi-points": 2,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 223
+    },
+    {
+      "id": "C23_R08",
+      "datasets": {
+        "buildings": 235,
+        "roads": 25,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 2,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 3,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 265
+    },
+    {
+      "id": "C24_R08",
+      "datasets": {
+        "buildings": 117,
+        "roads": 6,
+        "settlements": 1,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 1,
+        "poi-points": 2,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 128
+    },
+    {
+      "id": "C25_R08",
+      "datasets": {
+        "buildings": 1,
+        "roads": 3,
+        "settlements": 0,
+        "rivers-streams": 2,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 9,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 1,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 16
+    },
+    {
+      "id": "C26_R08",
+      "datasets": {
+        "buildings": 2,
+        "roads": 1,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 4,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 8
+    },
+    {
+      "id": "C27_R08",
+      "datasets": {
+        "buildings": 3,
+        "roads": 4,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 2,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 1,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 11
+    },
+    {
+      "id": "C28_R08",
+      "datasets": {
+        "buildings": 6,
+        "roads": 10,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 6,
+        "vegetation": 1,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 24
+    },
+    {
+      "id": "C29_R08",
+      "datasets": {
+        "buildings": 1,
+        "roads": 2,
+        "settlements": 0,
+        "rivers-streams": 5,
+        "drainage": 0,
+        "water-surfaces": 1,
+        "agriculture": 7,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 16
+    },
+    {
+      "id": "C30_R08",
+      "datasets": {
+        "buildings": 6,
+        "roads": 3,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 1,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 10
+    },
+    {
+      "id": "C01_R09",
+      "datasets": {
+        "buildings": 0,
+        "roads": 0,
+        "settlements": 0,
+        "rivers-streams": 1,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 1
+    },
+    {
+      "id": "C02_R09",
+      "datasets": {
+        "buildings": 0,
+        "roads": 1,
+        "settlements": 0,
+        "rivers-streams": 2,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 3
+    },
+    {
+      "id": "C03_R09",
+      "datasets": {
+        "buildings": 0,
+        "roads": 4,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 4
+    },
+    {
+      "id": "C04_R09",
+      "datasets": {
+        "buildings": 9,
+        "roads": 7,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 16
+    },
+    {
+      "id": "C05_R09",
+      "datasets": {
+        "buildings": 8,
+        "roads": 10,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 0,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 18
+    },
+    {
+      "id": "C06_R09",
+      "datasets": {
+        "buildings": 117,
+        "roads": 13,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 3,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 133
+    },
+    {
+      "id": "C07_R09",
+      "datasets": {
+        "buildings": 45,
+        "roads": 8,
+        "settlements": 0,
+        "rivers-streams": 0,
+        "drainage": 0,
+        "water-surfaces": 0,
+        "agriculture": 0,
+        "vegetation": 0,
+        "other-landuse": 3,
+        "poi-points": 0,
+        "poi-areas": 0,
+        "poi-lines": 0
+      },
+      "total_features": 56
+    }
+  ],
+  "total_exported_features": 14089
+}

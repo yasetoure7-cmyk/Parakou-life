@@ -1,0 +1,11 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"name":"Musée ethnographique et de plein air de Parakou","tourism":"museum","wikidata":"Q2784689","wikipedia":"fr:Musée ethnographique et de plein air de Parakou"},"geometry":{"type":"Point","coordinates":[458109.021122442,1031245.4271782137]}},
+{"type":"Feature","properties":{"description":"Palais Royal de Parakou ","name":"Palais Royal Parakou ","office":"administrative"},"geometry":{"type":"Point","coordinates":[458630.07794296695,1031641.70717648]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","religion":"muslim"},"geometry":{"type":"Point","coordinates":[458796.66961032775,1031252.0987242492]}},
+{"type":"Feature","properties":{"amenity":"toilets"},"geometry":{"type":"Point","coordinates":[458283.182508267,1031189.018993124]}},
+{"type":"Feature","properties":{"amenity":"toilets"},"geometry":{"type":"Point","coordinates":[458286.1359442035,1031198.6789081382]}},
+{"type":"Feature","properties":{"amenity":"post_office","name":"PASE DRBA TITIROU PAVE"},"geometry":{"type":"Point","coordinates":[458343.989402357,1031047.678013728]}},
+{"type":"Feature","properties":{"shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[458725.56971175934,1031050.6867961175]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"boutique"},"geometry":{"type":"Point","coordinates":[458905.81347357685,1031997.1903911538]}},
+{"type":"Feature","properties":{"name":"Que Dieu bénisse","shop":"copyshop"},"geometry":{"type":"Point","coordinates":[458383.69750078284,1031015.716280793]}}
+]}

@@ -1,0 +1,20 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"name":"Atelier de coiffure Chez Grâce Coiffure","phone":"96853298","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[451011.4467792891,1033249.7128848552]}},
+{"type":"Feature","properties":{"description":"Alimentation Générale et Divers","name":"Poissonnerie New Look","phone":"94877993","shop":"yes"},"geometry":{"type":"Point","coordinates":[451822.7710184197,1033285.1478313366]}},
+{"type":"Feature","properties":{"name":"Grâce de Dieu Coiffure","phone":"62710879","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[451443.1258171552,1033269.44655848]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée","religion":"muslim"},"geometry":{"type":"Point","coordinates":[451210.7677819473,1033261.4794902479]}},
+{"type":"Feature","properties":{"name":"Boutique de vente de divers","shop":"yes"},"geometry":{"type":"Point","coordinates":[451039.1617657542,1033248.7601747582]}},
+{"type":"Feature","properties":{"craft":"hvac","name":"Chez le Vulgarisateur","phone":"60420039"},"geometry":{"type":"Point","coordinates":[451319.7463148134,1033263.5315242442]}},
+{"type":"Feature","properties":{"name":"Boutique de divers","shop":"yes"},"geometry":{"type":"Point","coordinates":[451347.9562541138,1033263.2307326134]}},
+{"type":"Feature","properties":{"craft":"joiner","name":"Atelier de Menuiserie","phone":"94693252"},"geometry":{"type":"Point","coordinates":[451464.170705789,1033273.5994517498]}},
+{"type":"Feature","properties":{"name":"Établissement Les Pièces Détachées de Léo (PDL)","phone":"96800251","shop":"car_parts"},"geometry":{"type":"Point","coordinates":[451818.7287241015,1033284.1246270005]}},
+{"type":"Feature","properties":{"name":"Atelier Super Coiffeur","phone":"64053139","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[451171.5706843486,1033256.9405281063]}},
+{"type":"Feature","properties":{"shop":"department_store"},"geometry":{"type":"Point","coordinates":[451200.9420957571,1033263.3493200626]}},
+{"type":"Feature","properties":{"craft":"dressmaker","name":"Oluwa Tobi Conture","phone":"62355313"},"geometry":{"type":"Point","coordinates":[451451.92198194,1033269.7229961333]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"yes"},"geometry":{"type":"Point","coordinates":[451739.52100933593,1033282.9296478328]}},
+{"type":"Feature","properties":{"description":"vente de poteau et chaînage","name":"Ets Sentimental Ferraille","phone":"95366464","shop":"car_parts"},"geometry":{"type":"Point","coordinates":[451808.44882465457,1033282.7996075851]}},
+{"type":"Feature","properties":{"amenity":"water_point","name":"AEV"},"geometry":{"type":"Point","coordinates":[451078.80675834254,1033268.8214406415]}},
+{"type":"Feature","properties":{"name":"Ets La Paix Lavage auto moto","shop":"laundry"},"geometry":{"type":"Point","coordinates":[451023.2381803276,1033247.928971501]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"yes"},"geometry":{"type":"Point","coordinates":[451082.0127032666,1033251.0167982375]}},
+{"type":"Feature","properties":{"addr:city":"Parakou","name":"PALAIS ROYAL WOLOU CITE DES MENA","office":"government"},"geometry":{"type":"Point","coordinates":[451797.56145616196,1033296.3017911147]}}
+]}

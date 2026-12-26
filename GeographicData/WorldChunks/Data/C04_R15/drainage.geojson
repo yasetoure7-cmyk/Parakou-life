@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"covered":"no","intermittent":"yes","waterway":"ditch"},"geometry":{"type":"LineString","coordinates":[[445692.5826634895,1037747.5442210383],[445657.2934296787,1037700.8144146493],[445431.08641870966,1037025.699875628]]}}
+]}

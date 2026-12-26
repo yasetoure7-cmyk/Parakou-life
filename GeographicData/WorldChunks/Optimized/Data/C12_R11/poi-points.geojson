@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"amenity":"place_of_worship","religion":"muslim"},"geometry":{"type":"Point","coordinates":[453539.99002417736,1033262.9167074249]}},{"type":"Feature","properties":{"amenity":"restaurant","name":"Tibo-Bar"},"geometry":{"type":"Point","coordinates":[453929.2511447858,1033987.8733750107]}}]}

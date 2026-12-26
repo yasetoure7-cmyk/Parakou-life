@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"intermittent":"yes","waterway":"drain"},"geometry":{"type":"LineString","coordinates":[[458783.54652335244,1032000],[458825.3649163406,1031935.6265428588],[458872.9571828845,1031852.0025131254],[458906.6428718905,1031816.0895657627],[458942.4455569044,1031777.8415600818]]}}
+]}

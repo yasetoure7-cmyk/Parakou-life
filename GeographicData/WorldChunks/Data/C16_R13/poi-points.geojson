@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"craft":"dressmaker"},"geometry":{"type":"Point","coordinates":[457642.7392010156,1035617.715099525]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"boutique"},"geometry":{"type":"Point","coordinates":[457647.7407805623,1035622.7733569545]}}
+]}

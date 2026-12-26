@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"landuse":"residential"},"geometry":{"type":"Polygon","coordinates":[[[462000,1033577.9967232409],[462000,1034000],[461000,1034000],[461000,1033000],[461669.7359058988,1033000],[462000,1033577.9967232409]]]}}
+]}

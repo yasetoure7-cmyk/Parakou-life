@@ -1,0 +1,109 @@
+{
+  "world": "PARAKOU LIFE",
+  "chunks": 530,
+  "datasets": 12,
+  "total_files": 6360,
+  "written_files": 1810,
+  "skipped_empty_files": 4550,
+  "total_features": 89324,
+  "source_bytes": 32260969,
+  "optimized_bytes": 31975742,
+  "datasets_summary": {
+    "buildings": {
+      "files": 530,
+      "written": 400,
+      "skipped_empty": 130,
+      "features": 76255,
+      "source_bytes": 26701642,
+      "optimized_bytes": 26619127
+    },
+    "roads": {
+      "files": 530,
+      "written": 474,
+      "skipped_empty": 56,
+      "features": 8666,
+      "source_bytes": 3743810,
+      "optimized_bytes": 3731725
+    },
+    "settlements": {
+      "files": 530,
+      "written": 45,
+      "skipped_empty": 485,
+      "features": 50,
+      "source_bytes": 30544,
+      "optimized_bytes": 10034
+    },
+    "rivers-streams": {
+      "files": 530,
+      "written": 182,
+      "skipped_empty": 348,
+      "features": 303,
+      "source_bytes": 324338,
+      "optimized_bytes": 308320
+    },
+    "drainage": {
+      "files": 530,
+      "written": 11,
+      "skipped_empty": 519,
+      "features": 36,
+      "source_bytes": 35319,
+      "optimized_bytes": 13456
+    },
+    "water-surfaces": {
+      "files": 530,
+      "written": 29,
+      "skipped_empty": 501,
+      "features": 43,
+      "source_bytes": 84246,
+      "optimized_bytes": 63096
+    },
+    "agriculture": {
+      "files": 530,
+      "written": 160,
+      "skipped_empty": 370,
+      "features": 526,
+      "source_bytes": 299267,
+      "optimized_bytes": 282867
+    },
+    "vegetation": {
+      "files": 530,
+      "written": 58,
+      "skipped_empty": 472,
+      "features": 123,
+      "source_bytes": 107093,
+      "optimized_bytes": 87030
+    },
+    "other-landuse": {
+      "files": 530,
+      "written": 194,
+      "skipped_empty": 336,
+      "features": 367,
+      "source_bytes": 225020,
+      "optimized_bytes": 209852
+    },
+    "poi-points": {
+      "files": 530,
+      "written": 107,
+      "skipped_empty": 423,
+      "features": 2463,
+      "source_bytes": 438804,
+      "optimized_bytes": 418361
+    },
+    "poi-areas": {
+      "files": 530,
+      "written": 75,
+      "skipped_empty": 455,
+      "features": 249,
+      "source_bytes": 138288,
+      "optimized_bytes": 118779
+    },
+    "poi-lines": {
+      "files": 530,
+      "written": 75,
+      "skipped_empty": 455,
+      "features": 243,
+      "source_bytes": 132598,
+      "optimized_bytes": 113095
+    }
+  }
+}

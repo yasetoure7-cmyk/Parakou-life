@@ -1,0 +1,5 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"craft":"handicraft","name":"Mécanique"},"geometry":{"type":"Point","coordinates":[461099.3248299814,1037192.005816516]}},
+{"type":"Feature","properties":{"craft":"handicraft","name":"Sourou coiffure tresse"},"geometry":{"type":"Point","coordinates":[461153.1234581435,1037189.5745419319]}},
+{"type":"Feature","properties":{"craft":"handicraft","name":"Soudure"},"geometry":{"type":"Point","coordinates":[461117.1983073798,1037190.362545176]}}
+]}

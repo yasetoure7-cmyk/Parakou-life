@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"school"},"geometry":{"type":"Point","coordinates":[455604.68164939823,1028151.4936697119]}},
+{"type":"Feature","properties":{"amenity":"vehicle_inspection","name":"Garage chez Abel"},"geometry":{"type":"Point","coordinates":[455849.9689308606,1028379.0936406932]}}
+]}

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ceihe0u472itg"]
+
+[ext_resource type="Script" uid="uid://bxrptrc81uu0x" path="res://Scripts/Geography/first_city_section.gd" id="1_3v5ob"]
+
+[node name="Node3D" type="Node3D" unique_id=1378467329]
+script = ExtResource("1_3v5ob")

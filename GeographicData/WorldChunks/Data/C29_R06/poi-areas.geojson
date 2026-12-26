@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"access":"private","barrier":"fence","leisure":"park"},"geometry":{"type":"Polygon","coordinates":[[[470000,1028302.9030911524],[470000,1028282.2172078583],[470010.4028805852,1028292.969502871],[470000,1028302.9030911524]]]}}
+]}

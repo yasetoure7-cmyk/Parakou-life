@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"name":"Boutique","shop":"boutique"},"geometry":{"type":"Point","coordinates":[465824.89189158584,1030585.7343885229]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"boutique"},"geometry":{"type":"Point","coordinates":[465402.65708759736,1030448.0950994757]}}
+]}

@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[458095.33669787075,1026370.119903749]}}
+]}

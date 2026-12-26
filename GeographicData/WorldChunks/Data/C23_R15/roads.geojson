@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"primary","lanes":"2","lit":"yes","maxspeed":"50","ref":"RNIE 6","shoulder":"no","sidewalk":"no","smoothness":"bad","surface":"compacted","width":"7","osm_id":376477157},"geometry":{"type":"LineString","coordinates":[[464000,1037212.99531173],[464047.6019689972,1037432.348058362],[464054.834001084,1037458.5931718178]]}},
+{"type":"Feature","properties":{"highway":"unclassified","osm_id":1207908980},"geometry":{"type":"LineString","coordinates":[[464014.24867892073,1037487.8750318282],[464007.6782656708,1037489.6118605507],[464000,1037491.4456647121]]}}
+]}

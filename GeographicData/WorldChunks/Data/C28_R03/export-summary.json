@@ -1,0 +1,24 @@
+{
+  "chunk": "C28_R03",
+  "bounds": {
+    "min_easting": 469000,
+    "max_easting": 470000,
+    "min_northing": 1025000,
+    "max_northing": 1026000
+  },
+  "datasets": {
+    "buildings": 0,
+    "roads": 11,
+    "settlements": 0,
+    "rivers-streams": 0,
+    "drainage": 2,
+    "water-surfaces": 0,
+    "agriculture": 2,
+    "vegetation": 5,
+    "other-landuse": 1,
+    "poi-points": 0,
+    "poi-areas": 0,
+    "poi-lines": 0
+  },
+  "total_features": 21
+}

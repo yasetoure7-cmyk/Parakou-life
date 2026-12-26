@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"track","osm_id":1259058061},"geometry":{"type":"LineString","coordinates":[[458331.9204081406,1025000],[458331.48660704296,1024997.656854907],[458332.027083159,1024948.3348796006]]}}
+]}

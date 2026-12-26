@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"mobile_money_agent","name":"Agence Moov money"},"geometry":{"type":"Point","coordinates":[465163.4190238734,1028729.9061556066]}},
+{"type":"Feature","properties":{"amenity":"marketplace","name":"Marché tchakitibam"},"geometry":{"type":"Point","coordinates":[465362.21543297614,1028874.8396845853]}}
+]}

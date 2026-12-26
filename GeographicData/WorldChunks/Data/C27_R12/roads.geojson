@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"track","smoothness":"horrible","tracktype":"grade3","osm_id":376477158},"geometry":{"type":"LineString","coordinates":[[468819.61088132905,1035000],[468881.6743583213,1034585.0404863277],[468900.992630953,1034493.9228833831],[468927.9402299784,1034304.3005976629],[468959.54059820564,1034042.1025611073],[468958.1681111665,1034000]]}},
+{"type":"Feature","properties":{"highway":"track","source":"bing","source:date":"3/13/2012","osm_id":521381095},"geometry":{"type":"LineString","coordinates":[[468377.3263178907,1034298.3009477325],[468386.49156013527,1034347.7473029519]]}}
+]}

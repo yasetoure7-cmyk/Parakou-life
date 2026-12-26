@@ -1,0 +1,22 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"barrier":"lift_gate"},"geometry":{"type":"Point","coordinates":[460792.0768628026,1032024.2932145632]}},
+{"type":"Feature","properties":{"barrier":"lift_gate"},"geometry":{"type":"Point","coordinates":[460783.3262434146,1032025.7393604199]}},
+{"type":"Feature","properties":{"barrier":"gate"},"geometry":{"type":"Point","coordinates":[460347.6901104138,1032199.907556462]}},
+{"type":"Feature","properties":{"barrier":"gate"},"geometry":{"type":"Point","coordinates":[460676.7504713024,1032229.1034251119]}},
+{"type":"Feature","properties":{"amenity":"fuel","name":"JNP fuel station"},"geometry":{"type":"Point","coordinates":[460646.0797620197,1032034.1815467254]}},
+{"type":"Feature","properties":{"amenity":"atm","brand":"Ecobank","brand:wikidata":"Q930225","operator":"Ecobank","operator:wikidata":"Q930225"},"geometry":{"type":"Point","coordinates":[460324.8357916145,1032090.2650010143]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","religion":"muslim"},"geometry":{"type":"Point","coordinates":[460180.0215029294,1032813.0655916643]}},
+{"type":"Feature","properties":{"name":"Directement départementale de l'enseignement maternelle et primaire (ddemp)","office":"government"},"geometry":{"type":"Point","coordinates":[460593.46840324363,1032703.9831438835]}},
+{"type":"Feature","properties":{"amenity":"hospital","healthcare":"hospital","name":"Agence Nationale de la Transfusion Sanguine (ANTS)","phone":"002290123612164","website":"https://www.antsbenin.org/"},"geometry":{"type":"Point","coordinates":[460559.0612603141,1032441.6446977674]}},
+{"type":"Feature","properties":{"name":"Direction Départementale de Affaires Sociales et de la Microfinance du Borgou","office":"government"},"geometry":{"type":"Point","coordinates":[460550.70734532806,1032519.8864968625]}},
+{"type":"Feature","properties":{"amenity":"restaurant","cuisine":"african","name":"Chez Maman Jumeaux"},"geometry":{"type":"Point","coordinates":[460635.8141044486,1032587.6183853585]}},
+{"type":"Feature","properties":{"addr:city":"Parakou","name":"Société béninoise d'électricité","office":"company","operator":"SBEE"},"geometry":{"type":"Point","coordinates":[460581.47265378886,1032613.2796473075]}},
+{"type":"Feature","properties":{"amenity":"bar","name":"QG"},"geometry":{"type":"Point","coordinates":[460884.12131600716,1032393.773938052]}},
+{"type":"Feature","properties":{"name":"Amphi 2","office":"government"},"geometry":{"type":"Point","coordinates":[460968.29092316376,1032076.3115114649]}},
+{"type":"Feature","properties":{"name":"Poste momo","office":"accountant"},"geometry":{"type":"Point","coordinates":[460376.8820289257,1032923.3811039572]}},
+{"type":"Feature","properties":{"name":"DDD. B A","office":"government"},"geometry":{"type":"Point","coordinates":[460403.0765181027,1032917.262388055]}},
+{"type":"Feature","properties":{"name":"Cabine de momo","office":"accountant"},"geometry":{"type":"Point","coordinates":[460231.2317527691,1032839.8684013106]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Eglise global Aflame mission"},"geometry":{"type":"Point","coordinates":[460246.2455280127,1032853.1756608797]}},
+{"type":"Feature","properties":{"leisure":"stadium","name":"Stade de Parakou"},"geometry":{"type":"Point","coordinates":[460139.3209249319,1032797.7725483966]}},
+{"type":"Feature","properties":{"name":"Boutique de Mabici","shop":"boutique"},"geometry":{"type":"Point","coordinates":[460219.1097625713,1032830.2398776142]}}
+]}

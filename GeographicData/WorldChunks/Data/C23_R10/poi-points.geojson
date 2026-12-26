@@ -1,0 +1,7 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[464660.9080752489,1032531.6876083708]}},
+{"type":"Feature","properties":{"amenity":"training","name":"Soudeur"},"geometry":{"type":"Point","coordinates":[464732.3193094473,1032617.4511082445]}},
+{"type":"Feature","properties":{"amenity":"mobile_money_agent","name":"Agence Moov money"},"geometry":{"type":"Point","coordinates":[464759.8769778078,1032370.554312406]}},
+{"type":"Feature","properties":{"amenity":"training","name":"Glory coiffure"},"geometry":{"type":"Point","coordinates":[464965.5522771929,1032551.2014996653]}},
+{"type":"Feature","properties":{"name":"Ericson star","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[464662.8691390267,1032586.9221195435]}}
+]}

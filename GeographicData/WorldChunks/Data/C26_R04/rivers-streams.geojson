@@ -1,0 +1,7 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"intermittent":"yes","seasonal":"yes","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[467439.7440303412,1026244.8233345839],[467437.24056174787,1026245.566179322],[467434.1436415719,1026245.8562219382],[467431.7929451048,1026245.4159428962],[467430.19475266745,1026244.7970461356]]}},
+{"type":"Feature","properties":{"intermittent":"yes","layer":"-1","seasonal":"yes","tunnel":"culvert","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[467442.5491758318,1026250.2384540272],[467439.7440303412,1026244.8233345839]]}},
+{"type":"Feature","properties":{"intermittent":"yes","seasonal":"yes","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[467510.1922936197,1026302.7203647203],[467459.6476303003,1026274.3705831189],[467453.75643333996,1026269.1017660049],[467450.3592049709,1026264.8701364668],[467447.5657733366,1026260.3284340955],[467444.46446180873,1026255.3558032137],[467443.42975908425,1026252.5816000942],[467442.5491758318,1026250.2384540272]]}},
+{"type":"Feature","properties":{"intermittent":"yes","layer":"-1","seasonal":"yes","tunnel":"culvert","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[467516.2349168089,1026305.2029412297],[467510.1922936197,1026302.7203647203]]}},
+{"type":"Feature","properties":{"intermittent":"yes","seasonal":"yes","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[467547.60528072686,1026296.0998165682],[467516.2349168089,1026305.2029412297]]}}
+]}

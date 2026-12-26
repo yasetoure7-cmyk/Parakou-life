@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"landuse":"aquaculture","natural":"wetland","wetland":"swamp"},"geometry":{"type":"Polygon","coordinates":[[[454000,1032937.5517232134],[454000,1033000],[453914.64182115084,1033000],[453919.03955709096,1032954.7137547531],[454000,1032937.5517232134]]]}}
+]}

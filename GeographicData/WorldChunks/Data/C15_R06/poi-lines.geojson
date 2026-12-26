@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"leisure":"pitch","source":"bing"},"geometry":{"type":"LineString","coordinates":[[456932.78914174065,1029000],[456952.85908288317,1028992.0615744138],[456956.04033087625,1029000]]}}
+]}

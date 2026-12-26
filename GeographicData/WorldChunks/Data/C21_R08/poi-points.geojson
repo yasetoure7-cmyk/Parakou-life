@@ -1,0 +1,16 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[462584.0312459124,1030073.3295494493]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[462522.5886576136,1030187.8748093155]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[462191.58244272374,1030070.6358135229]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[462483.5720785758,1030883.1541804135]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[462463.1435638734,1030198.5128949756]}},
+{"type":"Feature","properties":{"healthcare":"yes","name":"Cabinet de soin le remède"},"geometry":{"type":"Point","coordinates":[462298.330829666,1030019.3091161927]}},
+{"type":"Feature","properties":{"healthcare":"yes","name":"Cabinet de soin (le remède)"},"geometry":{"type":"Point","coordinates":[462190.78788149246,1030077.9446793697]}},
+{"type":"Feature","properties":{"name":"Post Momo","office":"accountant"},"geometry":{"type":"Point","coordinates":[462204.99147005624,1030059.5777093284]}},
+{"type":"Feature","properties":{"name":"Post Momo","shop":"mall"},"geometry":{"type":"Point","coordinates":[462510.46644478134,1030906.37921803]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée"},"geometry":{"type":"Point","coordinates":[462577.2836291526,1030205.1912435316]}},
+{"type":"Feature","properties":{"amenity":"mobile_money_agent","name":"Moov money"},"geometry":{"type":"Point","coordinates":[462259.58766259847,1030506.1806984512]}},
+{"type":"Feature","properties":{"name":"Belle coiffure kouagou","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[462332.38742858975,1030225.2183417082]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"boutique"},"geometry":{"type":"Point","coordinates":[462174.28976914636,1030818.7317233211]}},
+{"type":"Feature","properties":{"amenity":"pub","name":"Feu vert"},"geometry":{"type":"Point","coordinates":[462695.480751024,1030479.9325293452]}}
+]}

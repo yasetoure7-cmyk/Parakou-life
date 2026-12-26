@@ -1,0 +1,6 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"access":"agricultural","highway":"track","smoothness":"very_horrible","tracktype":"grade5","osm_id":743628519},"geometry":{"type":"LineString","coordinates":[[468939.2192316187,1030001.9353801354],[468941.2211799596,1030000]]}},
+{"type":"Feature","properties":{"access":"agricultural","highway":"track","smoothness":"very_bad","tracktype":"grade3","osm_id":743628526},"geometry":{"type":"LineString","coordinates":[[469000,1030053.4478130171],[468939.2192316187,1030001.9353801354],[468936.8582761888,1030000]]}},
+{"type":"Feature","properties":{"highway":"track","osm_id":1443686484},"geometry":{"type":"LineString","coordinates":[[469000,1030947.400941788],[468989.53119690676,1030956.6406268547],[468967.74468923046,1030957.6309676118]]}},
+{"type":"Feature","properties":{"highway":"track","osm_id":1443686488},"geometry":{"type":"LineString","coordinates":[[468965.1355077675,1030976.8927021011],[468968.29418531526,1030985.6355172624],[468973.4916534755,1030989.666823536],[468974.41080483055,1031000]]}}
+]}

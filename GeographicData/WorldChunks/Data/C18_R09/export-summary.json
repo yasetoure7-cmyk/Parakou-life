@@ -1,0 +1,24 @@
+{
+  "chunk": "C18_R09",
+  "bounds": {
+    "min_easting": 459000,
+    "max_easting": 460000,
+    "min_northing": 1031000,
+    "max_northing": 1032000
+  },
+  "datasets": {
+    "buildings": 1862,
+    "roads": 69,
+    "settlements": 1,
+    "rivers-streams": 6,
+    "drainage": 0,
+    "water-surfaces": 0,
+    "agriculture": 1,
+    "vegetation": 0,
+    "other-landuse": 2,
+    "poi-points": 16,
+    "poi-areas": 4,
+    "poi-lines": 4
+  },
+  "total_features": 1965
+}

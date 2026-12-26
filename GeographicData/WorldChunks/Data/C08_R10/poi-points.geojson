@@ -1,0 +1,21 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"name":"Boutique  OAUL N'DEBOU","phone":"65898875","shop":"yes"},"geometry":{"type":"Point","coordinates":[449679.7993350432,1032762.897773052]}},
+{"type":"Feature","properties":{"description":"CLCAM PARAKOU , Guichet de Tourou","name":"FECECAM-BEBIN","office":"financial","phone":"96378451"},"geometry":{"type":"Point","coordinates":[449516.43284601084,1032637.256505009]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"yes"},"geometry":{"type":"Point","coordinates":[449632.6661514959,1032736.158560372]}},
+{"type":"Feature","properties":{"name":"Boutique de vente de divers","shop":"yes"},"geometry":{"type":"Point","coordinates":[449717.64933560725,1032998.1264180659]}},
+{"type":"Feature","properties":{"amenity":"school","name":"EPP Tourou"},"geometry":{"type":"Point","coordinates":[449393.36757917464,1032991.7047580153]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"yes"},"geometry":{"type":"Point","coordinates":[449668.62618835195,1032758.8546247933]}},
+{"type":"Feature","properties":{"amenity":"food_court","name":"Buvette"},"geometry":{"type":"Point","coordinates":[449302.74513839855,1032693.3696808672]}},
+{"type":"Feature","properties":{"amenity":"cafe","name":"Cafétéria"},"geometry":{"type":"Point","coordinates":[449331.16848622856,1032528.3394940735]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée","religion":"muslim"},"geometry":{"type":"Point","coordinates":[449728.3576113037,1032813.1850799513]}},
+{"type":"Feature","properties":{"craft":"joiner","name":"Atelier de menuiserie"},"geometry":{"type":"Point","coordinates":[449718.3385206092,1032784.5291291336]}},
+{"type":"Feature","properties":{"name":"Cabine de Transfert Mobil money","shop":"money_transfer"},"geometry":{"type":"Point","coordinates":[449615.53548604634,1032727.7448799588]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée","religion":"muslim"},"geometry":{"type":"Point","coordinates":[449331.2411156742,1032499.8915658958]}},
+{"type":"Feature","properties":{"amenity":"health_post","name":"Cabinet de soins infirmiers Parakletos","phone":"95004801"},"geometry":{"type":"Point","coordinates":[449411.05880430975,1032571.5315791187]}},
+{"type":"Feature","properties":{"amenity":"coworking_space","name":"Espace de travail Menuiserie"},"geometry":{"type":"Point","coordinates":[449298.26377652446,1032482.7089832192]}},
+{"type":"Feature","properties":{"amenity":"courthouse","description":"commissariat du premier Arrondissement, poste de Tourou","name":"Commissariat de Tourou","phone":"94986158"},"geometry":{"type":"Point","coordinates":[449203.2878570802,1032483.7399325777]}},
+{"type":"Feature","properties":{"name":"Ets SEFZO et Fils","shop":"copyshop"},"geometry":{"type":"Point","coordinates":[449394.4703978904,1032566.4120575399]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","denomination":"evangelical","name":"Église URHC de Tourou","religion":"christian"},"geometry":{"type":"Point","coordinates":[449273.1978573385,1032804.9110437563]}},
+{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Mosquée","religion":"muslim"},"geometry":{"type":"Point","coordinates":[449533.53215550963,1032790.2090370266]}},
+{"type":"Feature","properties":{"name":"MASHALLAH COIFFURE","phone":"64265133","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[449738.55366311833,1032800.4902954026]}}
+]}

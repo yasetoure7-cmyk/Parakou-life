@@ -1,0 +1,6 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"residential","source":"bing","source:date":"3/13/2012","osm_id":517312934},"geometry":{"type":"LineString","coordinates":[[460000,1040351.9727078591],[460006.78547792876,1040352.537119841]]}},
+{"type":"Feature","properties":{"highway":"unclassified","osm_id":618321672},"geometry":{"type":"LineString","coordinates":[[460128.59038540255,1040101.3929620459],[460000,1040082.75202078]]}},
+{"type":"Feature","properties":{"highway":"track","osm_id":1193751625},"geometry":{"type":"LineString","coordinates":[[460128.59038540255,1040101.3929620459],[460155.9126726979,1040181.3112028298]]}},
+{"type":"Feature","properties":{"highway":"residential","osm_id":1428888773},"geometry":{"type":"LineString","coordinates":[[460056.64964802045,1040295.2834821729],[460000,1040289.0377031674]]}}
+]}

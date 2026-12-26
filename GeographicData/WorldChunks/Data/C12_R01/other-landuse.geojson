@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"barrier":"wall","landuse":"construction"},"geometry":{"type":"Polygon","coordinates":[[[453808.0050151604,1023649.5346838376],[454000,1023585.9399993784],[454000,1023795.0010466867],[453883.04284747463,1023833.2550912197],[453808.0050151604,1023649.5346838376]]]}}
+]}

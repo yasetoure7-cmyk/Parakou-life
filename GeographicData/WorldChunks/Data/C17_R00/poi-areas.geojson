@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"leisure":"pitch","source":"bing","source:date":"3/13/2012","sport":"running"},"geometry":{"type":"Polygon","coordinates":[[[458613.854129197,1022557.1823297549],[458614.84134890523,1022535.135395277],[458637.3815395356,1022536.1397931377],[458636.39430720697,1022558.1867265507],[458613.854129197,1022557.1823297549]]]}}
+]}

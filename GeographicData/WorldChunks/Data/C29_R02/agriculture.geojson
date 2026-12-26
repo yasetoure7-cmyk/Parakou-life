@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"crop":"vegetable;yes","landuse":"farmland","name":"Périmètre maraîcher du PSAIAB à Kpassa","operator":"MAEP","produce":"vegetables","source":"survey"},"geometry":{"type":"Polygon","coordinates":[[[470716.65151427826,1024989.0559000557],[470780.0386849061,1024981.3285006722],[470799.40737406857,1025000],[470713.1569603136,1025000],[470716.65151427826,1024989.0559000557]]]}}
+]}

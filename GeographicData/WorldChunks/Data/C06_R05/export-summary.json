@@ -1,0 +1,24 @@
+{
+  "chunk": "C06_R05",
+  "bounds": {
+    "min_easting": 447000,
+    "max_easting": 448000,
+    "min_northing": 1027000,
+    "max_northing": 1028000
+  },
+  "datasets": {
+    "buildings": 0,
+    "roads": 0,
+    "settlements": 0,
+    "rivers-streams": 0,
+    "drainage": 0,
+    "water-surfaces": 0,
+    "agriculture": 0,
+    "vegetation": 0,
+    "other-landuse": 0,
+    "poi-points": 0,
+    "poi-areas": 0,
+    "poi-lines": 0
+  },
+  "total_features": 0
+}

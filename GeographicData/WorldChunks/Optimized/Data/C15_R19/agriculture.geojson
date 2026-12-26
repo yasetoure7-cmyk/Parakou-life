@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"landuse":"farmyard","source":"bing","source:date":"2012"},"geometry":{"type":"Polygon","coordinates":[[[456848.24216219335,1041000],[457000,1041000],[457000,1041003.9836410987],[456857.0678351028,1041044.2599329125],[456848.24216219335,1041000]]]}}]}

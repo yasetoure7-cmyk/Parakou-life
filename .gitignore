@@ -1,3 +1,10 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Large original source download (kept locally)
+GeographicData/Raw/benin-latest.osm.pbf
+
+# Temporary script backups
+*.backup_*
+*.before_*

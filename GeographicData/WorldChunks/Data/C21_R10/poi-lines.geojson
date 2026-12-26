@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"place_of_worship","building":"yes","denomination":"sunni","religion":"muslim"},"geometry":{"type":"LineString","coordinates":[[462026.69999855716,1032874.6632385642],[462043.35953295947,1032876.006821372],[462044.3469258681,1032863.8772759201],[462027.6764161312,1032862.5447593906],[462026.69999855716,1032874.6632385642]]}}
+]}

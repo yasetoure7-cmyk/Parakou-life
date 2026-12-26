@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"place_of_worship","building":"mosque","religion":"muslim"},"geometry":{"type":"LineString","coordinates":[[461288.3074458462,1036303.231909408],[461311.82364763174,1036300.1457883945],[461309.24592342286,1036280.8111458773],[461285.72970995074,1036283.8972680022],[461288.3074458462,1036303.231909408]]}}
+]}

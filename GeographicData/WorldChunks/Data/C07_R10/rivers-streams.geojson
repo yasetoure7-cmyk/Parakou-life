@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"source":"Bing","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[448869.7239334117,1032769.9284397368],[448785.49352132913,1032941.0806084161],[448753.47199967963,1033000]]}}
+]}

@@ -1,0 +1,5 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"healthcare":"yes","name":"Le remède"},"geometry":{"type":"Point","coordinates":[465254.4228320442,1031106.8717914522]}},
+{"type":"Feature","properties":{"name":"Oluwa","shop":"hairdresser"},"geometry":{"type":"Point","coordinates":[465322.47307887673,1031485.5594530974]}},
+{"type":"Feature","properties":{"healthcare":"yes","name":"Les Saules st kemer"},"geometry":{"type":"Point","coordinates":[465334.06687531347,1031765.3898592743]}}
+]}

@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"pub","name":"La patience"},"geometry":{"type":"Point","coordinates":[466016.03646913136,1032013.4267988653]}}
+]}

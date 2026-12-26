@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"intermittent":"yes","name":"Dama","seasonal":"yes","waterway":"stream"},"geometry":{"type":"LineString","coordinates":[[460000,1030009.3354248783],[460000.90658405575,1030008.3496420665],[460017.8673076989,1030002.2734238141],[460020.847410175,1030000]]}}
+]}

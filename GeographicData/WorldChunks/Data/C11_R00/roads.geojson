@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"unclassified","surface":"unpaved","osm_id":375333678},"geometry":{"type":"LineString","coordinates":[[453000,1022831.6323218975],[452940.94921878935,1022754.7961040945],[452883.4875919043,1022678.1684695745],[452853.2954184761,1022617.86265528]]}}
+]}

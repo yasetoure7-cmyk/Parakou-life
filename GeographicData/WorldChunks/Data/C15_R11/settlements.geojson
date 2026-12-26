@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"name":"Alaga","place":"neighbourhood"},"geometry":{"type":"Point","coordinates":[456955.42752151715,1033634.5718872423]}},
+{"type":"Feature","properties":{"name":"Camp Adagbè","place":"neighbourhood"},"geometry":{"type":"Point","coordinates":[456768.0495337127,1033063.6064805754]}}
+]}

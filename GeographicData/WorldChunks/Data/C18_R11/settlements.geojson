@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"name":"Ladji Farani","place":"quarter","source":"local knowledge;aerial imagery"},"geometry":{"type":"Point","coordinates":[459269.3105177966,1033996.8892698043]}}
+]}

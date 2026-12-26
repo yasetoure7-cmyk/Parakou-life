@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"courthouse","name":"Cours d'Appel de Parakou"},"geometry":{"type":"Point","coordinates":[454304.6565278693,1032893.4920711654]}},
+{"type":"Feature","properties":{"amenity":"fast_food","cuisine":"african","description":"igname pilé","fixme":"Freeform tag `cuisine` used, to be doublechecked","name":"18 Marmites"},"geometry":{"type":"Point","coordinates":[454716.5014262202,1032299.8535906748]}}
+]}

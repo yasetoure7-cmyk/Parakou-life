@@ -1,0 +1,6 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"unclassified","surface":"unpaved","osm_id":204053210},"geometry":{"type":"LineString","coordinates":[[444319.42312256194,1032000],[444320.86906924634,1031982.3387705241],[444361.0923317537,1031559.795432598]]}},
+{"type":"Feature","properties":{"highway":"unclassified","osm_id":204054247},"geometry":{"type":"LineString","coordinates":[[444361.0923317537,1031559.795432598],[444367.113191153,1031500.5578885978]]}},
+{"type":"Feature","properties":{"highway":"unclassified","osm_id":204054248},"geometry":{"type":"LineString","coordinates":[[444367.113191153,1031500.5578885978],[444267.2781848239,1031538.2374904295],[444005.887351195,1031640.8298971369],[444000,1031643.2601917664]]}},
+{"type":"Feature","properties":{"highway":"unclassified","osm_id":204054250},"geometry":{"type":"LineString","coordinates":[[444367.113191153,1031500.5578885978],[444767.30253015645,1031366.6134385671],[445000,1031287.5262471624]]}}
+]}

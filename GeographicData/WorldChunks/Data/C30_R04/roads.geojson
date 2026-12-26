@@ -1,0 +1,5 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"highway":"tertiary","lanes":"2","smoothness":"very_bad","surface":"compacted","osm_id":378334026},"geometry":{"type":"LineString","coordinates":[[471000,1026761.9865781121],[471007.1206747283,1026761.7407063389],[471123.0373953005,1026753.8454162728]]}},
+{"type":"Feature","properties":{"highway":"track","tracktype":"grade2","osm_id":743403026},"geometry":{"type":"LineString","coordinates":[[471000,1026324.7141134737],[471023.6805016775,1026315.6071955897],[471034.58379886823,1026312.083284889],[471046.6521436143,1026309.7304496978],[471059.5292961419,1026307.9220541739]]}},
+{"type":"Feature","properties":{"highway":"track","tracktype":"grade3","osm_id":1251340811},"geometry":{"type":"LineString","coordinates":[[471067.10144514544,1026511.6502358],[471000,1026531.1971717748]]}}
+]}

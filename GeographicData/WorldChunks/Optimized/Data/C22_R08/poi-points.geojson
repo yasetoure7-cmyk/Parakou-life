@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"amenity":"pub","name":"Bar de repos"},"geometry":{"type":"Point","coordinates":[463130.6134318608,1030519.8608051006]}},{"type":"Feature","properties":{"amenity":"place_of_worship","name":"Eglise biblique de la vie profonde"},"geometry":{"type":"Point","coordinates":[463587.1902801079,1030463.994784358]}}]}

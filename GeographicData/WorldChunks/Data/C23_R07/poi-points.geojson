@@ -1,0 +1,8 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"training","name":"Confection"},"geometry":{"type":"Point","coordinates":[464556.8959849663,1029850.7672455756]}},
+{"type":"Feature","properties":{"amenity":"pub","name":"Bar restaurant temple du nord"},"geometry":{"type":"Point","coordinates":[464752.50871743314,1029794.546043815]}},
+{"type":"Feature","properties":{"amenity":"cafe","name":"Cafétéria sans soucis"},"geometry":{"type":"Point","coordinates":[464841.56555821316,1029787.7764535571]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"boutique"},"geometry":{"type":"Point","coordinates":[464394.66276157333,1029924.6043822322]}},
+{"type":"Feature","properties":{"name":"Boutique","shop":"boutique"},"geometry":{"type":"Point","coordinates":[464906.17661236366,1029732.172285656]}},
+{"type":"Feature","properties":{"healthcare":"yes","name":"Grâce divine"},"geometry":{"type":"Point","coordinates":[464296.4869831397,1029926.6182106675]}}
+]}

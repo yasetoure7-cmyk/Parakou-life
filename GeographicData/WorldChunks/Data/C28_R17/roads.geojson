@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"fixme":"unfinished","highway":"unclassified","osm_id":376477222},"geometry":{"type":"LineString","coordinates":[[469000,1039325.3247716326],[469046.40480689565,1039337.3680357689],[469116.88315062923,1039355.2554974966],[469749.2963891543,1039515.8076195974],[469879.1252623717,1039545.7231255543],[469991.01937668497,1039540.0745257497]]}},
+{"type":"Feature","properties":{"access":"agricultural","highway":"track","smoothness":"very_bad","tracktype":"grade3","osm_id":742744576},"geometry":{"type":"LineString","coordinates":[[469971.0777854454,1039535.4244030684],[469989.3341180827,1039533.0662751293],[469996.99658188573,1039531.8883566742],[470000,1039530.9094261193]]}}
+]}

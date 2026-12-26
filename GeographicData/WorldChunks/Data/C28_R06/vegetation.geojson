@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"barrier":"fence","landuse":"meadow"},"geometry":{"type":"Polygon","coordinates":[[[469751.79112805624,1028000],[469766.5078545636,1028000],[469758.8849428093,1028006.9344506342],[469751.79112805624,1028000]]]}}
+]}

@@ -1,0 +1,5 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"intermittent":"yes","waterway":"drain"},"geometry":{"type":"LineString","coordinates":[[457042.8533475593,1032531.7634371956],[457044.61790980684,1032528.687861467]]}},
+{"type":"Feature","properties":{"intermittent":"yes","layer":"-1","tunnel":"culvert","waterway":"drain"},"geometry":{"type":"LineString","coordinates":[[457038.7542528433,1032558.6787425544],[457042.8533475593,1032531.7634371956]]}},
+{"type":"Feature","properties":{"intermittent":"yes","waterway":"drain"},"geometry":{"type":"LineString","coordinates":[[457034.6496260876,1032570.6903127489],[457036.70953743503,1032566.5861835895],[457037.73771033494,1032562.9254456017],[457038.7542528433,1032558.6787425544]]}}
+]}

@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"amenity":"marketplace","name":"Marché de Kpassa"},"geometry":{"type":"Polygon","coordinates":[[[470075.20908458985,1027000],[470159.8356275444,1027000],[470163.74769703916,1027016.5881558978],[470084.66020325816,1027028.6003401104],[470075.20908458985,1027000]]]}}
+]}

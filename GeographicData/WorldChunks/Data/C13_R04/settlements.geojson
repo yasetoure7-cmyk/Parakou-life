@@ -1,0 +1,4 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"fixme":"name","place":"hamlet","source":"Bing"},"geometry":{"type":"Point","coordinates":[454498.914191925,1026034.957223284]}},
+{"type":"Feature","properties":{"name":"Kpètè-Kpètèrou","place":"hamlet"},"geometry":{"type":"Point","coordinates":[454524.32506326906,1026041.0306086316]}}
+]}

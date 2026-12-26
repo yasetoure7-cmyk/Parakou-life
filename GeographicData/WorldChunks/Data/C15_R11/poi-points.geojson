@@ -1,0 +1,7 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"name":"Ogo oluwa","shop":"clothes"},"geometry":{"type":"Point","coordinates":[456343.1697137399,1033977.9001481174]}},
+{"type":"Feature","properties":{"shop":"clothes"},"geometry":{"type":"Point","coordinates":[456358.7723981381,1033967.2685977009]}},
+{"type":"Feature","properties":{"amenity":"cafe"},"geometry":{"type":"Point","coordinates":[456382.9031540458,1033972.5704906614]}},
+{"type":"Feature","properties":{"craft":"dressmaker","name":"Jb-couture"},"geometry":{"type":"Point","coordinates":[456362.58498122124,1033969.2654726164]}},
+{"type":"Feature","properties":{"shop":"clothes"},"geometry":{"type":"Point","coordinates":[456355.36155472905,1033970.9762718491]}}
+]}
