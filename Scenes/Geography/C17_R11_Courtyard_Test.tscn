@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://pqbvs1edcvkf"]
+
+[ext_resource type="Script" path="res://Scripts/Geography/first_city_section_c17_r11_courtyard_experiment.gd" id="1_3v5ob"]
+
+[node name="Node3D" type="Node3D" unique_id=1378467329]
+script = ExtResource("1_3v5ob")
