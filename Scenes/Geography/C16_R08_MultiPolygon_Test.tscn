@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Geography/first_city_section_c16_r08_multipolygon_experiment.gd" id="1"]
+
+[node name="C16_R08_MultiPolygon_Test" type="Node3D"]
+script = ExtResource("1")
