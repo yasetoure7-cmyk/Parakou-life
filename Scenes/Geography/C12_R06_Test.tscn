@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Geography/c12_column_row_test.gd" id="1"]
+
+[node name="C12_R00_Test" type="Node3D"]
+script = ExtResource("1")
+chunk_id = "C12_R06"
+origin_east = 453000.0
+origin_north = 1028000.0
+max_buildings = 500
+max_roads = 200
