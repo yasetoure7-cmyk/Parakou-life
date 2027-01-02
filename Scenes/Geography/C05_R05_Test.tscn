@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Geography/c05_column_row_test.gd" id="1"]
+
+[node name="C05_R05_Test" type="Node3D"]
+script = ExtResource("1")
+chunk_id = "C05_R05"
+origin_east = 446000.0
+origin_north = 1027000.0
